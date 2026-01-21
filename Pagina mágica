@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios de Brujería Blanca y Negra - Lillith Dulzura</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #0c0c0c;
+            color: #f0e6d6;
+            line-height: 1.6;
+            background-image: 
+                radial-gradient(circle at 20% 30%, rgba(88, 28, 28, 0.15) 0%, transparent 20%),
+                radial-gradient(circle at 80% 70%, rgba(28, 28, 88, 0.15) 0%, transparent 20%);
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header */
+        header {
+            background: linear-gradient(to right, #1a0f0f, #2d1b1b);
+            padding: 30px 0;
+            border-bottom: 2px solid #5d2e2e;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.5);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(to right, #8b4513, #d2691e, #8b4513);
+        }
+        
+        .logo {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .logo h1 {
+            font-size: 2.8rem;
+            background: linear-gradient(to right, #8b4513, #d2691e);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            text-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+            letter-spacing: 1px;
+        }
+        
+        .logo p {
+            font-style: italic;
+            color: #c9b18b;
+            font-size: 1.2rem;
+            margin-top: 5px;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+            flex-wrap: wrap;
+            gap: 30px;
+        }
+        
+        nav a {
+            color: #f0e6d6;
+            text-decoration: none;
+            font-size: 1.2rem;
+            padding: 8px 16px;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            border: 1px solid transparent;
+        }
+        
+        nav a:hover {
+            color: #d2691e;
+            border: 1px solid #8b4513;
+            background-color: rgba(139, 69, 19, 0.1);
+        }
+        
+        /* Hero Section */
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+            background: radial-gradient(ellipse at center, rgba(26, 15, 15, 0.9) 0%, rgba(10, 5, 5, 0.95) 100%);
+            border-bottom: 1px solid #3a1f1f;
+        }
+        
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            color: #d2691e;
+        }
+        
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #c9b18b;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background: linear-gradient(to right, #5d2e2e, #8b4513);
+            color: #f0e6d6;
+            padding: 15px 35px;
+            font-size: 1.2rem;
+            border-radius: 30px;
+            text-decoration: none;
+            margin-top: 20px;
+            transition: all 0.3s ease;
+            border: 2px solid #d2691e;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+        
+        .cta-button:hover {
+            background: linear-gradient(to right, #8b4513, #5d2e2e);
+            transform: translateY(-3px);
+            box-shadow: 0 5px 15px rgba(139, 69, 19, 0.4);
+        }
+        
+        /* Services Section */
+        .services {
+            padding: 80px 0;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 60px;
+            color: #d2691e;
+            position: relative;
+        }
+        
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 3px;
+            background: linear-gradient(to right, #8b4513, #d2691e, #8b4513);
+            margin: 15px auto;
+        }
+        
+        .services-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+        }
+        
+        .service-card {
+            flex: 1;
+            min-width: 300px;
+            max-width: 500px;
+            background: rgba(26, 15, 15, 0.8);
+            border-radius: 15px;
+            padding: 30px;
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+            border: 1px solid #3a1f1f;
+            transition: transform 0.3s ease;
+        }
+        
+        .service-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .white-witch {
+            border-top: 5px solid #c9b18b;
+        }
+        
+        .black-witch {
+            border-top: 5px solid #5d2e2e;
+        }
+        
+        .service-icon {
+            font-size: 3rem;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+        
+        .white-witch .service-icon {
+            color: #c9b18b;
+        }
+        
+        .black-witch .service-icon {
+            color: #8b4513;
+        }
+        
+        .service-card h3 {
+            font-size: 1.8rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        
+        .service-card ul {
+            list-style: none;
+            padding-left: 10px;
+        }
+        
+        .service-card li {
+            padding: 10px 0;
+            border-bottom: 1px dashed #3a1f1f;
+            position: relative;
+            padding-left: 30px;
+        }
+        
+        .service-card li:before {
+            content: '✦';
+            position: absolute;
+            left: 0;
+            color: #d2691e;
+        }
+        
+        /* Contact Section */
+        .contact {
+            padding: 80px 0;
+            background: rgba(26, 15, 15, 0.9);
+            border-top: 1px solid #3a1f1f;
+            border-bottom: 1px solid #3a1f1f;
+        }
+        
+        .contact-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 40px;
+            justify-content: center;
+            align-items: center;
+        }
+        
+        .contact-info {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .contact-info h3 {
+            font-size: 2rem;
+            margin-bottom: 30px;
+            color: #d2691e;
+        }
+        
+        .contact-method {
+            display: flex;
+            align-items: center;
+            margin-bottom: 25px;
+            padding: 15px;
+            background: rgba(45, 27, 27, 0.6);
+            border-radius: 10px;
+            border-left: 4px solid #8b4513;
+        }
+        
+        .contact-icon {
+            font-size: 1.8rem;
+            color: #d2691e;
+            margin-right: 20px;
+            width: 50px;
+        }
+        
+        .contact-details h4 {
+            font-size: 1.2rem;
+            margin-bottom: 5px;
+            color: #c9b18b;
+        }
+        
+        .contact-details p, .contact-details a {
+            color: #f0e6d6;
+            text-decoration: none;
+            font-size: 1.1rem;
+            word-break: break-all;
+        }
+        
+        .contact-details a:hover {
+            color: #d2691e;
+            text-decoration: underline;
+        }
+        
+        /* Footer */
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            background-color: #1a0f0f;
+            border-top: 1px solid #3a1f1f;
+        }
+        
+        .disclaimer {
+            font-size: 0.9rem;
+            color: #a67c52;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            font-style: italic;
+            line-height: 1.5;
+        }
+        
+        .copyright {
+            color: #c9b18b;
+            font-size: 1rem;
+        }
+        
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .logo h1 {
+                font-size: 2.2rem;
+            }
+            
+            nav ul {
+                gap: 10px;
+            }
+            
+            nav a {
+                font-size: 1rem;
+                padding: 6px 12px;
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .section-title {
+                font-size: 2rem;
+            }
+            
+            .service-card {
+                min-width: 100%;
+            }
+        }
+        
+        /* Efectos especiales */
+        .candle {
+            position: fixed;
+            width: 20px;
+            height: 40px;
+            background: linear-gradient(to right, #8b4513, #a0522d, #8b4513);
+            border-radius: 10px 10px 5px 5px;
+            bottom: 20px;
+            right: 20px;
+            z-index: 100;
+            box-shadow: 0 0 10px rgba(210, 105, 30, 0.3);
+        }
+        
+        .candle::before {
+            content: '';
+            position: absolute;
+            top: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 10px;
+            height: 15px;
+            background: radial-gradient(ellipse at center, #ffd700, #ff8c00, transparent 70%);
+            border-radius: 50% 50% 20% 20%;
+            animation: flame 2s infinite alternate;
+        }
+        
+        @keyframes flame {
+            0%, 100% {
+                transform: translateX(-50%) scale(1);
+                background: radial-gradient(ellipse at center, #ffd700, #ff8c00, transparent 70%);
+            }
+            50% {
+                transform: translateX(-50%) scale(1.1);
+                background: radial-gradient(ellipse at center, #ffff00, #ff4500, transparent 70%);
+            }
+        }
+        
+        .moon {
+            position: fixed;
+            width: 60px;
+            height: 60px;
+            background: radial-gradient(circle at 30% 30%, #f0e6d6, #c9b18b);
+            border-radius: 50%;
+            top: 20px;
+            left: 20px;
+            box-shadow: 0 0 20px rgba(201, 177, 139, 0.5);
+            z-index: 100;
+        }
+        
+        .moon::after {
+            content: '';
+            position: absolute;
+            width: 15px;
+            height: 15px;
+            background-color: rgba(139, 69, 19, 0.2);
+            border-radius: 50%;
+            top: 15px;
+            left: 10px;
+        }
+    </style>
+</head>
+<body>
+    <!-- Elementos decorativos -->
+    <div class="candle"></div>
+    <div class="moon"></div>
+    
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Chocolate y Café</h1>
+                <p>Brujería Blanca y Negra con Propósito</p>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    
+    <!-- Hero Section -->
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h2>Magia y Sabiduría Ancestral a Tu Servicio</h2>
+            <p>Con más de 15 años de experiencia en el arte de la brujería, ofrezco servicios tanto de brujería blanca para el bienestar y la protección, como de brujería negra para casos especiales que requieran enfoques más directos. Cada trabajo es realizado con dedicación, ética y respeto por las energías universales.</p>
+            <a href="#contacto" class="cta-button">Consulta Gratis</a>
+        </div>
+    </section>
+    
+    <!-- Services Section -->
+    <section id="servicios" class="services">
+        <div class="container">
+            <h2 class="section-title">Mis Servicios</h2>
+            <div class="services-container">
+                <!-- Brujería Blanca -->
+                <div class="service-card white-witch">
+                    <div class="service-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3>Brujería Blanca</h3>
+                    <p>Enfocada en el bien, la protección y la armonía. Trabajos realizados con energías positivas para:</p>
+                    <ul>
+                        <li>Amarres de amor puros y éticos</li>
+                        <li>Protección contra energías negativas</li>
+                        <li>Limpieza de casas y personas</li>
+                        <li>Sanación emocional y espiritual</li>
+                        <li>Atracción de prosperidad y abundancia</li>
+                        <li>Resolución de conflictos familiares</li>
+                        <li>Mejora de la salud y vitalidad</li>
+                    </ul>
+                </div>
+                
+                <!-- Brujería Negra -->
+                <div class="service-card black-witch">
+                    <div class="service-icon">
+                        <i class="fas fa-star-and-crescent"></i>
+                    </div>
+                    <h3>Brujería Negra</h3>
+                    <p>Para casos especiales que requieran acciones más directas. Siempre con responsabilidad y ética:</p>
+                    <ul>
+                        <li>Amarres de amor intensos</li>
+                        <li>Separación de parejas indeseadas</li>
+                        <li>Protección contra enemigos</li>
+                        <li>Justicia kármica y retornos</li>
+                        <li>Trabajos de venganza controlada</li>
+                        <li>Dominación y control en situaciones específicas</li>
+                        <li>Ruptura de maldiciones y hechizos ajenos</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Contact Section -->
+    <section id="contacto" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contacto</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <h3>Consulta Gratuita</h3>
+                    <p>Ofrezco una primera consulta gratuita para evaluar tu situación y determinar el mejor camino a seguir. Contacta conmigo a través de los siguientes medios:</p>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Correo Electrónico</h4>
+                            <a href="mailto:chocolateycafe87@gmail.com">chocolateycafe87@gmail.com</a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>WhatsApp</h4>
+                            <a href="https://wa.me/584127456421" target="_blank">+58 412 745 6421</a>
+                            <p>Respuesta en menos de 24 horas</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Horario de Atención</h4>
+                            <p>Lunes a Sábado: 9:00 AM - 8:00 PM</p>
+                            <p>Domingos: Solo consultas urgentes</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <div class="contact-details">
+                            <h4>Confidencialidad Garantizada</h4>
+                            <p>Todos los trabajos y consultas son completamente confidenciales. Respeto tu privacidad en todo momento.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p class="disclaimer">Nota: Los servicios ofrecidos tienen fines espirituales y de crecimiento personal. Los resultados pueden variar según la situación individual y la disposición de cada persona. Se requiere fe y apertura mental para obtener los mejores resultados.</p>
+            <p class="copyright">© 2023 Chocolate y Café - Servicios de Brujería Blanca y Negra. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+    
+    <script>
+        // Smooth scrolling para los enlaces del menú
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                
+                window.scrollTo({
+                    top: targetElement.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            });
+        });
+        
+        // Efecto de parpadeo en la llama de la vela
+        const candle = document.querySelector('.candle');
+        setInterval(() => {
+            const randomScale = 0.9 + Math.random() * 0.2;
+            candle.style.transform = `scale(${randomScale})`;
+        }, 300);
+        
+        // Mostrar/ocultar elementos al hacer scroll
+        window.addEventListener('scroll', function() {
+            const moon = document.querySelector('.moon');
+            const scrollPosition = window.scrollY;
+            
+            // La luna se mueve ligeramente con el scroll
+            moon.style.transform = `translateY(${scrollPosition * 0.1}px)`;
+        });
+    </script>
+</body>
+</html>
